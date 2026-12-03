@@ -11,7 +11,7 @@ app.use(express.json());
 app.use(
   cors({
     origin: [
-      "https://www.web3networks.org",
+      "https://www.web3networks.net",
 
     ],
     credentials: true,
